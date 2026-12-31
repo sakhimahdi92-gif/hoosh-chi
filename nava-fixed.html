@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f9fd">
+<title>نوا | گفتار به نوشتار زنده</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#172033;--muted:#758096;--line:#e7eaf1;--bg:#f8f9fd;--brand:#635bdb;--brand2:#8b83f3;--mint:#159a7d;--card:#fff;--shadow:0 18px 55px rgba(34,42,76,.08)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#eeedff 0,transparent 28%),var(--bg);color:var(--ink);font-family:Vazirmatn,system-ui,sans-serif}
+button,select{font:inherit}.wrap{max-width:1120px;margin:auto;padding:22px 20px 55px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:42px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:15px;background:linear-gradient(145deg,#766ef0,#5148c7);display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px #655bd944}.logo svg{width:25px}
+.brand-name{font-weight:800;font-size:22px}.brand-sub{font-size:11px;color:var(--muted);margin-top:-3px}
+.header-right{display:flex;align-items:center;gap:10px}.pill{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font-size:12px;color:#59647a}
+.hero{text-align:center;margin:0 auto 30px;max-width:690px}.eyebrow{display:inline-flex;align-items:center;gap:7px;background:#eeedff;color:#5a52c9;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:700}.dot{width:7px;height:7px;background:#756cf0;border-radius:50%}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.35;margin:16px 0 8px;letter-spacing:-1.5px}h1 span{color:var(--brand)}.hero p{color:var(--muted);font-size:15px;line-height:2;margin:0}
+.workspace{background:var(--card);border:1px solid #eceef5;border-radius:25px;box-shadow:var(--shadow);overflow:hidden}
+.toolbar{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.field{display:flex;align-items:center;gap:9px;color:#647087;font-size:12px}.field select{background:#f8f9fc;border:1px solid var(--line);border-radius:11px;padding:9px 13px;color:var(--ink);outline:none}
+.status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px}.status i{width:8px;height:8px;border-radius:50%;background:#c5cbd6}.status.live{color:var(--mint)}.status.live i{background:#20bd98;box-shadow:0 0 0 4px #20bd981c}
+.editor{padding:24px 26px 15px;min-height:290px}.editor-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.editor-head strong{font-size:14px}.wordcount{font-size:11px;color:#9aa2b2}
+textarea{width:100%;min-height:210px;resize:vertical;border:0;outline:0;font:400 16px/2.1 Vazirmatn,system-ui;color:#283247;background:transparent}textarea::placeholder{color:#b0b7c5}
+.interim{min-height:30px;color:#8179e9;font-size:14px;border-top:1px dashed #ecebfa;padding-top:7px}
+.wavebox{margin:0 25px 20px;background:#f8f8ff;border:1px solid #efeffb;border-radius:16px;padding:14px 18px;display:flex;align-items:center;gap:14px}.wave-icon{width:38px;height:38px;border-radius:12px;background:#eeedff;color:var(--brand);display:grid;place-items:center;flex:none}.wave-icon svg{width:20px}.wave{height:27px;display:flex;align-items:center;gap:4px;flex:1;justify-content:center}.wave b{display:block;width:3px;height:7px;border-radius:9px;background:#b9b5f6;opacity:.7}.wave.active b{animation:pulse .7s ease-in-out infinite alternate}.wave.active b:nth-child(3n){animation-delay:.2s}.wave.active b:nth-child(2n){animation-delay:.4s}@keyframes pulse{to{height:24px;background:#7169e7;opacity:1}}
+.timer{font-size:12px;color:#7e8799;min-width:55px;text-align:left;direction:ltr;font-variant-numeric:tabular-nums}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 25px 22px;flex-wrap:wrap}.main-actions,.secondary{display:flex;gap:9px;flex-wrap:wrap}
+.btn{border:0;border-radius:13px;padding:12px 17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:13px;transition:.18s}.btn:disabled{opacity:.42;cursor:not-allowed}.primary{color:white;background:linear-gradient(135deg,#7169e7,#5951cf);box-shadow:0 8px 18px #665ddc35}.primary:hover:not(:disabled){transform:translateY(-1px)}.soft{background:#f3f4f9;color:#566078}.soft:hover:not(:disabled){background:#e9ebf4}.danger{color:#c25b68;background:#fff2f3}
+.notice{padding:13px 22px;background:#fbfcff;border-top:1px solid var(--line);font-size:11px;color:#8993a5;line-height:1.9}
+.lower{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:18px}.panel{background:#fff;border:1px solid #eceef5;border-radius:18px;padding:18px}.panel h2{font-size:14px;margin:0 0 12px}.sessions{display:flex;flex-direction:column;gap:8px}.session{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fafbfe;border:1px solid #eef0f5;padding:10px 12px;border-radius:12px;font-size:12px}.session button{border:0;background:transparent;color:var(--brand);cursor:pointer;font-size:11px}.empty{font-size:12px;color:#9aa2b2;padding:8px 0}.feature-list{display:grid;gap:10px}.feature{display:flex;gap:10px;font-size:12px;color:#58647a}.feature b{color:#273149}
+.faq{margin-top:22px}.faq h2{font-size:17px}.faq details{background:#fff;border:1px solid #eceef5;border-radius:13px;padding:12px 15px;margin:8px 0;font-size:12px;color:#657086}.faq summary{font-weight:700;color:#29344a;cursor:pointer}
+footer{text-align:center;color:#a0a7b5;font-size:11px;margin-top:30px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#20283a;color:#fff;padding:11px 17px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 25px #10172b33;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:720px){.wrap{padding:15px 12px 38px}header{margin-bottom:30px}.header-right .pill:first-child{display:none}.hero p{font-size:13px}.toolbar{padding:14px}.editor{padding:20px 16px 12px}.wavebox{margin:0 14px 16px}.actions{padding:0 14px 18px}.lower{grid-template-columns:1fr}.main-actions{width:100%}.main-actions .btn{flex:1}.secondary{width:100%}.secondary .btn{flex:1}.btn{padding:11px 12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><div class="wrap">
+<header><div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M8 7v10M4 10v4M16 7v10M20 10v4"/></svg></div><div><div class="brand-name">نوا</div><div class="brand-sub">گفتار، بی‌درنگ به نوشتار</div></div></div><div class="header-right"><span class="pill">نسخه آزمایشی · اصلاح‌شده</span><span class="pill">ذخیره محلی</span></div></header>
+<section class="hero"><div class="eyebrow"><span class="dot"></span> دستیار پیاده‌سازی گفتار</div><h1>فقط صحبت کن؛ <span>نوا می‌نویسد.</span></h1><p>گفتارت را به متن تبدیل کن؛ ساده و در همان لحظه. مناسب یادداشت‌برداری، کلاس، جلسه و ثبت ایده‌ها.</p></section>
+<main class="workspace">
+<div class="toolbar"><label class="field">زبان گفتار <select id="language"><option value="fa-IR">فارسی</option><option value="ar-SA">العربية</option><option value="en-US">English</option></select></label><div class="status" id="status"><i></i><span>آماده شروع</span></div></div>
+<section class="editor"><div class="editor-head"><strong>متن پیاده‌سازی‌شده</strong><span class="wordcount" id="count">۰ کلمه</span></div><textarea id="transcript" placeholder="شروع ضبط را بزن و صحبت کن. متن شناسایی‌شده اینجا نمایش داده می‌شود..." spellcheck="false"></textarea><div class="interim" id="interim" aria-live="polite"></div><div id="diagnostic" role="status" style="display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:#fff5e8;color:#8a5414;font-size:12px;line-height:1.9"></div></section>
+<div class="wavebox"><div class="wave-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-4 0h8"/></svg></div><div class="wave" id="wave" aria-hidden="true"></div><div class="timer" id="timer">00:00</div></div>
+<div class="actions"><div class="main-actions"><button class="btn primary" id="start">● شروع ضبط زنده</button><button class="btn soft" id="pause" disabled>توقف موقت</button><button class="btn soft" id="stop" disabled>پایان ضبط</button></div><div class="secondary"><button class="btn soft" id="save">ذخیره جلسه</button><button class="btn soft" id="copy">کپی متن</button><button class="btn soft" id="txt">دانلود TXT</button><button class="btn soft" id="srt">دانلود SRT</button><button class="btn danger" id="clear">پاک‌کردن</button></div></div>
+<div class="notice">موتور فعلی از قابلیت تشخیص گفتار مرورگر استفاده می‌کند. بسته به مرورگر، ممکن است پردازش صدا به سرویس شرکت سازنده مرورگر ارسال شود. برای اطلاعات حساس از این نسخه آزمایشی استفاده نکن. نوا هنوز سرویس اختصاصی ابری یا حساب کاربری ندارد.</div>
+</main>
+<div class="lower"><section class="panel"><h2>جلسات ذخیره‌شده روی همین دستگاه</h2><div class="sessions" id="sessions"><div class="empty">هنوز جلسه‌ای ذخیره نشده است.</div></div></section><section class="panel"><h2>در این نسخه</h2><div class="feature-list"><div class="feature">✦ <span><b>متن زنده:</b> نمایش نتیجه تشخیص گفتار در لحظه</span></div><div class="feature">文 <span><b>سه زبان:</b> فارسی، عربی و انگلیسی</span></div><div class="feature">↧ <span><b>خروجی:</b> TXT و SRT با زمان‌بندی تقریبی</span></div><div class="feature">◷ <span><b>ذخیره محلی:</b> نگهداری جلسات در مرورگر</span></div></div></section></div>
+<section class="faq"><h2>پرسش‌های متداول</h2><details><summary>آیا نوا بدون اینترنت کار می‌کند؟</summary>این نسخه به پشتیبانی تشخیص گفتار مرورگر وابسته است و معمولاً برای تشخیص گفتار به اینترنت نیاز دارد.</details><details><summary>آیا صدای من روی سرور نوا ذخیره می‌شود؟</summary>خیر؛ این نسخه Backend اختصاصی ندارد. با این حال، مرورگر ممکن است صدا را برای تشخیص به سرویس خودش ارسال کند.</details><details><summary>آیا فارسی و عربی را هم‌زمان تشخیص می‌دهد؟</summary>خیر. در هر نوبت باید یک زبان انتخاب شود.</details><details><summary>کدام مرورگر مناسب است؟</summary>نسخه‌های جدید Chrome معمولاً پشتیبانی بهتری دارند؛ پشتیبانی در مرورگرهای دیگر یکسان نیست.</details></section>
+<footer>نوا · نسخه MVP آزمایشی · امکانات ابری و اشتراک در مراحل بعدی توسعه می‌یابند.</footer></div><div class="toast" id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id), SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let recognition=null, mode='idle', finalText='', interimText='', elapsed=0, tickStart=0, clock=null, segments=[], sessionStarted=0;
+const wave=$('wave');for(let i=0;i<34;i++){let b=document.createElement('b');wave.appendChild(b)}
+function toast(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2400)}
+function count(){let n=$('transcript').value.trim().split(/\s+/).filter(Boolean).length;$('count').textContent=n.toLocaleString('fa-IR')+' کلمه'}
+function status(t,live=false){$('status').innerHTML='<i></i><span>'+t+'</span>';$('status').className='status'+(live?' live':'');wave.classList.toggle('active',live)}
+function fmt(s){return [Math.floor(s/60),s%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function seconds(){return elapsed+(tickStart?Math.floor((Date.now()-tickStart)/1000):0)}
+function clockStart(){tickStart=Date.now();clearInterval(clock);clock=setInterval(()=>$('timer').textContent=fmt(seconds()),400)}
+function clockStop(){if(tickStart){elapsed+=Math.floor((Date.now()-tickStart)/1000);tickStart=0}clearInterval(clock);clock=null;$('timer').textContent=fmt(elapsed)}
+function render(){ $('transcript').value=finalText; $('interim').textContent=interimText; count(); }
+function setButtons(){ $('start').disabled=mode==='recording'||mode==='stopping';$('pause').disabled=mode==='idle'||mode==='stopping';$('stop').disabled=mode==='idle';$('pause').textContent=mode==='paused'?'ادامه ضبط':'توقف موقت';$('language').disabled=mode!=='idle';}
+function showDiag(message){
+ $('diagnostic').style.display='block';
+ $('diagnostic').textContent=message;
+ toast(message);
+}
+function buildRecognition(){
+ if(!SR){
+   const msg='قابلیت تشخیص گفتار در این مرورگر در دسترس نیست. صفحه را با Chrome به‌روز و از طریق آدرس HTTPS باز کن؛ پیش‌نمایش فایل و مرورگر داخلی پیام‌رسان ممکن است پشتیبانی نکند.';
+   $('diagnostic').style.display='block';$('diagnostic').textContent=msg;toast(msg);status('تشخیص گفتار پشتیبانی نمی‌شود');return null
+ }
+ const r=new SR();r.lang=$('language').value;r.continuous=true;r.interimResults=true;r.maxAlternatives=1;
+ r.onstart=()=>{mode='recording';status('در حال شنیدن…',true);clockStart();setButtons()};
+ r.onresult=e=>{let interim='';for(let i=e.resultIndex;i<e.results.length;i++){let result=e.results[i],txt=result[0].transcript.trim();if(result.isFinal&&txt){finalText+=(finalText&&!/\s$/.test(finalText)?' ':'')+txt;segments.push({time:seconds(),text:txt})}else interim+=result[0].transcript}interimText=interim;render()};
+ r.onerror=e=>{
+   const m={
+    'not-allowed':'اجازه میکروفون داده نشده است. مجوز میکروفون سایت را در تنظیمات مرورگر فعال کن.',
+    'audio-capture':'مرورگر به میکروفون دسترسی ندارد؛ اتصال و مجوز میکروفون را بررسی کن.',
+    'network':'میکروفون فعال است، اما سرویس تشخیص گفتار به شبکه وصل نمی‌شود. اینترنت و VPN/فیلترشکن را بررسی کن.',
+    'no-speech':'صدایی دریافت نشد. نزدیک‌تر و واضح‌تر صحبت کن و دوباره امتحان کن.',
+    'service-not-allowed':'این مرورگر یا سرویس، تشخیص گفتار را اجازه نمی‌دهد.',
+    'language-not-supported':'زبان انتخاب‌شده توسط سرویس گفتار پشتیبانی نمی‌شود.',
+    'aborted':'درخواست تشخیص گفتار لغو شد. دوباره شروع کن.',
+    'unknown':'مرورگر نتوانست موتور تشخیص گفتار را راه‌اندازی کند.'
+   };
+   const msg=m[e.error]||('خطای تشخیص گفتار: '+e.error);
+   $('diagnostic').style.display='block';$('diagnostic').textContent=msg+' (کد: '+e.error+')';
+   toast(msg);
+   if(['not-allowed','audio-capture','service-not-allowed','language-not-supported','network','aborted'].includes(e.error)){
+     mode='idle';clockStop();interimText='';render();status('ضبط شروع نشد یا اتصال قطع شد');setButtons();
+   }
+ };
+ r.onnomatch=()=>{ $('diagnostic').style.display='block';$('diagnostic').textContent='صدا دریافت شد، اما کلمه‌ای تشخیص داده نشد. زبان انتخاب‌شده را بررسی کن.'; };
+ r.onend=()=>{
+   if(mode==='recording'){
+     // Restart only after a short delay; keep errors visible instead of silently appearing to work.
+     setTimeout(()=>{if(mode==='recording'){try{r.start()}catch(e){
+       mode='idle';clockStop();status('اتصال تشخیص گفتار پایان یافت');setButtons();
+       $('diagnostic').style.display='block';$('diagnostic').textContent='اتصال سرویس تشخیص گفتار قطع شد. صفحه را در Chrome به‌روز و با اینترنت پایدار دوباره امتحان کن.';
+     }}},250);
+   } else if(mode==='paused'||mode==='idle'){interimText='';render()}
+ };
+ return r;
+}
+$('start').onclick=async()=>{
+ $('diagnostic').style.display='none';$('diagnostic').textContent='';
+ if(mode==='paused'){
+   mode='recording';setButtons();
+   try{recognition.start()}catch(e){mode='paused';setButtons();showDiag('ادامه ضبط ناموفق بود: '+(e.message||e.name||'خطای نامشخص'))}
+   return
+ }
+ if(mode!=='idle')return;
+ if(!window.isSecureContext && location.hostname!=='localhost'){
+   showDiag('مرورگر اجازه دسترسی مطمئن به میکروفون را نمی‌دهد؛ نوا را از یک نشانی HTTPS باز کن، نه از پیش‌نمایش یا فایل محلی.');
+   status('نیاز به اتصال امن');return;
+ }
+ if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+   showDiag('این محیط دسترسی میکروفون را فراهم نمی‌کند. لینک سایت را مستقیماً در Chrome باز کن.');
+   status('دسترسی میکروفون در دسترس نیست');return;
+ }
+ // Request microphone permission explicitly so a blocked permission is not mistaken for a working recorder.
+ let stream;
+ try{
+   stream=await navigator.mediaDevices.getUserMedia({audio:true});
+   stream.getTracks().forEach(track=>track.stop());
+ }catch(e){
+   const messages={
+     'NotAllowedError':'اجازه میکروفون رد شده است. در تنظیمات سایت، مجوز Microphone را روی Allow بگذار.',
+     'NotFoundError':'میکروفونی در دستگاه پیدا نشد.',
+     'NotReadableError':'میکروفون در برنامه دیگری مشغول است یا سیستم‌عامل اجازه استفاده نمی‌دهد.',
+     'SecurityError':'مرورگر به‌دلیل ناامن بودن آدرس، دسترسی میکروفون را مسدود کرده است.'
+   };
+   showDiag(messages[e.name]||('دسترسی میکروفون ناموفق بود: '+(e.message||e.name)));
+   status('میکروفون در دسترس نیست');return;
+ }
+ recognition=buildRecognition();
+ if(!recognition)return;
+ mode='recording';setButtons();status('درخواست اتصال به موتور گفتار…');
+ try{recognition.start()}
+ catch(e){mode='idle';status('شروع ضبط ناموفق بود');setButtons();showDiag('موتور تشخیص گفتار شروع نشد: '+(e.message||e.name||'خطای نامشخص'))}
+};
+$('pause').onclick=()=>{if(!recognition)return;if(mode==='recording'){mode='paused';clockStop();interimText='';recognition.stop();status('ضبط موقتاً متوقف شد');setButtons()}else if(mode==='paused'){mode='recording';try{recognition.start()}catch(e){toast('ادامه ضبط ممکن نشد.')}}};
+$('stop').onclick=()=>{if(recognition){mode='idle';recognition.onend=null;try{recognition.stop()}catch(e){}recognition=null}clockStop();interimText='';render();status('ضبط پایان یافت');setButtons();};
+$('language').onchange=()=>{$('transcript').dir=$('language').value==='en-US'?'ltr':'rtl'};
+$('transcript').addEventListener('input',()=>{finalText=$('transcript').value;count()});
+function saveFile(name,body,type='text/plain;charset=utf-8'){if(!body.trim()){toast('متنی برای خروجی وجود ندارد.');return}let url=URL.createObjectURL(new Blob(['\ufeff'+body],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200)}
+$('txt').onclick=()=>saveFile('nava-transcript.txt',$('transcript').value);
+$('srt').onclick=()=>{if(!segments.length){toast('برای ساخت زیرنویس ابتدا گفتار ثبت کن.');return}const stamp=s=>{let ms=s*1000,h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000),mil=Math.floor(ms%1000);return [h,m,sec].map(v=>String(v).padStart(2,'0')).join(':')+','+String(mil).padStart(3,'0')};let out=segments.map((g,i)=>`${i+1}\n${stamp(g.time)} --> ${stamp((segments[i+1]?.time??g.time+3))}\n${g.text}\n`).join('\n');saveFile('nava-subtitles.srt',out)};
+$('copy').onclick=async()=>{if(!$('transcript').value.trim()){toast('متنی برای کپی وجود ندارد.');return}try{await navigator.clipboard.writeText($('transcript').value);toast('متن کپی شد.')}catch(e){$('transcript').select();document.execCommand('copy');toast('متن انتخاب شد؛ کپی را انجام بده.')}};
+const KEY='nava_local_sessions_v1';
+function getSessions(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+function drawSessions(){let list=getSessions(),box=$('sessions');box.innerHTML='';if(!list.length){box.innerHTML='<div class="empty">هنوز جلسه‌ای ذخیره نشده است.</div>';return}list.slice().reverse().forEach(item=>{let row=document.createElement('div');row.className='session';let label=document.createElement('span');label.textContent=item.name+' · '+new Date(item.date).toLocaleDateString('fa-IR');let actions=document.createElement('span');let load=document.createElement('button');load.textContent='بازکردن';load.onclick=()=>{if(mode!=='idle'){toast('ابتدا ضبط را پایان بده.');return}finalText=item.text;segments=item.segments||[];elapsed=item.elapsed||0;$('timer').textContent=fmt(elapsed);render();toast('جلسه بارگذاری شد.')};let del=document.createElement('button');del.textContent='حذف';del.onclick=()=>{localStorage.setItem(KEY,JSON.stringify(getSessions().filter(x=>x.id!==item.id)));drawSessions();toast('جلسه حذف شد.')};actions.append(load,del);row.append(label,actions);box.append(row)})}
+$('save').onclick=()=>{let text=$('transcript').value.trim();if(!text){toast('متنی برای ذخیره وجود ندارد.');return}let list=getSessions();list.push({id:Date.now(),name:'جلسه '+(list.length+1),date:new Date().toISOString(),text,segments,elapsed:seconds()});try{localStorage.setItem(KEY,JSON.stringify(list));drawSessions();toast('جلسه روی همین دستگاه ذخیره شد.')}catch(e){toast('فضای ذخیره مرورگر کافی نیست.')}};
+$('clear').onclick=()=>{if(mode!=='idle'){toast('ابتدا ضبط را پایان بده.');return}if($('transcript').value&&!confirm('متن فعلی پاک شود؟'))return;finalText='';interimText='';segments=[];elapsed=0;$('timer').textContent='00:00';render();toast('متن پاک شد.')};
+drawSessions();count();setButtons();if(!SR)status('مرورگر از تشخیص گفتار پشتیبانی نمی‌کند');
+</script></body></html>
